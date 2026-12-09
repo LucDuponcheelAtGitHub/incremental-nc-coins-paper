@@ -7,7 +7,7 @@ non-empty $(n,q)$-queens solutions for $1 \le q \le n$* on top of
 ## Source & Attribution
 
 - **Authors:** Marc Duponcheel and Luc Duponcheel (2026)
-- **Companion repository:** <https://github.com/NofanTasi/incremental-nc-coins-problem>
+- **Companion repository:** <https://github.com/LucDuponcheelAtGitHub/incremental-nc-coins-paper>
 - **Palomar Lean repository:** <https://github.com/LucDuponcheelAtGitHub/incremental-nc-coins>
 - **License:** Apache-2.0
 
