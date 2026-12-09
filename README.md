@@ -1,7 +1,7 @@
 # Incremental Cyclic Latin Squares for Non-Empty $(n,q)$-Queens Solutions
 
 Standalone Formal Papers Lean 4 package formalizing *Incremental cyclic Latin squares representing
-non-empty $(n,q)$-queens solutions for $1 \le q \le n$* on top of
+non-empty $(n,q)$-queens solutions for `1 ≤ q ≤ n`* on top of
 [`PaperLib.Combinatorics.LatinSquare.Basic`](https://github.com/google-deepmind/formal-papers).
 
 ## Source & Attribution
